@@ -1,0 +1,1 @@
+[تحميل لعبة Cut the Rope Full آخر نسخة مهكرة للأندرويد](https://games4apk.com/cut-the-rope/)
